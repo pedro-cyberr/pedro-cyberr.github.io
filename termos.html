@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Termos de Uso — Torre Rúnica</title>
+<meta name="t-pt" content="Termos de Uso — Torre Rúnica"><meta name="t-en" content="Terms of Use — Rune Tower"><meta name="t-es" content="Términos de Uso — Torre Rúnica">
+<meta name="description" content="Termos de uso do jogo Torre Rúnica.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2314111c%22%2F%3E%3Crect%20x%3D%225%22%20y%3D%222%22%20width%3D%226%22%20height%3D%2212%22%20fill%3D%22%236d6a85%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%221%22%20width%3D%228%22%20height%3D%223%22%20fill%3D%22%238e8aa8%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%226%22%20width%3D%222%22%20height%3D%224%22%20fill%3D%22%237cf3ff%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%2214%22%20width%3D%2210%22%20height%3D%222%22%20fill%3D%22%233d6b4a%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14111c;--bg2:#1d1828;--card:#241e33;--line:#3a3150;--txt:#ece6f6;--mut:#a79fbc;--gold:#e8c35a;--rune:#7cf3ff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.px{font-family:"Pixelify Sans",system-ui,sans-serif}
+a{color:var(--rune)}
+header.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:980px;margin:0 auto;padding:14px 20px}
+header.bar .brand{white-space:nowrap;font-family:"Pixelify Sans",sans-serif;font-weight:700;font-size:20px;color:var(--gold);text-decoration:none}
+.langs{display:flex;gap:6px}
+.langs button{background:none;border:1px solid var(--line);color:var(--mut);font:inherit;font-size:13px;padding:4px 10px;border-radius:6px;cursor:pointer}
+.langs button.on{border-color:var(--gold);color:var(--gold)}
+main{max-width:980px;margin:0 auto;padding:0 20px 40px}
+.hero{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:center;padding:36px 0 40px;border-bottom:1px solid var(--line)}
+.hero h1{font-family:"Pixelify Sans",sans-serif;font-size:clamp(40px,7vw,64px);line-height:1;margin:0 0 10px;color:var(--gold);text-shadow:4px 4px 0 #4a2f12}
+.hero .tag{font-family:"Pixelify Sans",sans-serif;color:var(--rune);font-size:18px;margin:0 0 18px}
+.hero p.lead{color:var(--txt);max-width:56ch;margin:0 0 24px}
+.cta{display:inline-block;background:var(--gold);color:#1a1206;font-family:"Pixelify Sans",sans-serif;font-weight:700;font-size:20px;text-decoration:none;padding:12px 22px;border-radius:4px;box-shadow:0 4px 0 #8a6a1c}
+.cta:hover{filter:brightness(1.08)}.cta:active{transform:translateY(2px);box-shadow:0 2px 0 #8a6a1c}
+.free{color:var(--mut);font-size:14px;margin-top:12px}
+.art{background:radial-gradient(circle at 50% 40%,#2c2442,var(--bg) 70%);border:1px solid var(--line);border-radius:8px;padding:20px 24px 0;display:flex;justify-content:center}
+.tower{width:100%;max-width:190px;height:auto;image-rendering:pixelated}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:36px 0}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.feat h3{font-family:"Pixelify Sans",sans-serif;color:var(--gold);font-size:19px;margin:0 0 6px;font-weight:600}
+.feat p{margin:0;color:var(--mut);font-size:15px}
+.doc{max-width:720px;padding:28px 0 10px}
+.doc h1{font-family:"Pixelify Sans",sans-serif;color:var(--gold);font-size:34px;line-height:1.15;margin:0 0 4px}
+.doc .date{color:var(--mut);margin:0 0 22px;font-size:14px}
+.doc h2{font-size:18px;margin:24px 0 6px;color:var(--txt)}
+.doc p{margin:0 0 10px;color:#d6cfe6;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);max-width:980px;margin:0 auto;padding:20px;color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:var(--mut)}
+html[lang=pt-BR] [data-l]:not([data-l=pt]),html[lang=en] [data-l]:not([data-l=en]),html[lang=es] [data-l]:not([data-l=es]){display:none!important}
+@media (max-width:420px){.langs button{padding:4px 7px;font-size:12px}header.bar{padding:12px 14px}}
+@media (max-width:720px){.hero{grid-template-columns:1fr;text-align:left}.art{order:-1;max-width:220px}.feats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="bar"><a class="brand" data-keep="./" href="./"><span data-l="pt">Torre Rúnica</span><span data-l="en">Rune Tower</span><span data-l="es">Torre Rúnica</span></a><nav class="langs" aria-label="Idioma / Language"><button type="button" data-set="pt">Português</button><button type="button" data-set="en">English</button><button type="button" data-set="es">Español</button></nav></header>
+<main>
+<article class="doc" data-l="pt"><h1>Termos de Uso — Torre Rúnica</h1><p class="date">Última atualização: 15 de dezembro de 2026</p><p>Ao jogar o Torre Rúnica, você concorda com estes termos.</p><h2>1. O jogo</h2><p>O Torre Rúnica é um jogo gratuito de Rabbit Desenvolvedor. Você pode instalá-lo e jogá-lo para uso pessoal, sem fins comerciais.</p><h2>2. Itens do jogo</h2><p>Almas, runas, chaves, ouro, cartas e aparências são itens virtuais. Eles não têm valor em dinheiro, não podem ser trocados por dinheiro e existem só dentro do jogo.</p><h2>3. Progresso</h2><p>O progresso fica salvo no seu aparelho. Para não perdê-lo ao trocar de celular ou reinstalar o jogo, use a Cópia de segurança nos Ajustes. O desenvolvedor não consegue recuperar progresso perdido.</p><h2>4. Compras</h2><p>A compra &quot;Remover anúncios&quot; é processada pelo Google Play e fica ligada à sua conta Google. Reembolsos seguem as regras do Google Play. Use &quot;Restaurar compra&quot; se trocar de aparelho.</p><h2>5. Anúncios</h2><p>O jogo mostra anúncios do Google AdMob. Os anúncios com recompensa são sempre opcionais.</p><h2>6. Uso correto</h2><p>Não modifique, copie para revenda nem tente burlar o jogo, as compras ou os anúncios.</p><h2>7. Mudanças</h2><p>O jogo pode receber atualizações que mudam conteúdo e equilíbrio, e estes termos podem ser atualizados. A data no topo indica a versão atual.</p><h2>8. Garantia</h2><p>O jogo é oferecido como está, sem garantias além das exigidas por lei. O desenvolvedor não responde por perdas causadas por falhas do aparelho, da conexão ou de serviços de terceiros, nos limites permitidos pela lei.</p><h2>9. Privacidade</h2><p>Veja a Política de Privacidade nos Ajustes.</p><h2>10. Contato</h2><p><a href="mailto:contato.rabbit1298@gmail.com">contato.rabbit1298@gmail.com</a></p></article>
+<article class="doc" data-l="en"><h1>Terms of Use — Rune Tower</h1><p class="date">Last updated: December 15, 2026</p><p>By playing Rune Tower (Torre Rúnica), you agree to these terms.</p><h2>1. The game</h2><p>Rune Tower is a free game by Rabbit Desenvolvedor. You may install and play it for personal, non-commercial use.</p><h2>2. In-game items</h2><p>Souls, runes, keys, gold, cards and looks are virtual items. They have no cash value, cannot be exchanged for money and exist only inside the game.</p><h2>3. Progress</h2><p>Your progress is saved on your device. To keep it when you switch phones or reinstall the game, use Backup in Settings. The developer cannot recover lost progress.</p><h2>4. Purchases</h2><p>The &quot;Remove ads&quot; purchase is processed by Google Play and tied to your Google account. Refunds follow Google Play&#x27;s rules. Use &quot;Restore purchase&quot; if you switch devices.</p><h2>5. Ads</h2><p>The game shows ads from Google AdMob. Rewarded ads are always optional.</p><h2>6. Fair use</h2><p>Do not modify the game, copy it for resale or try to cheat the game, its purchases or its ads.</p><h2>7. Changes</h2><p>The game may receive updates that change content and balance, and these terms may be updated. The date at the top shows the current version.</p><h2>8. Warranty</h2><p>The game is provided as is, without warranties beyond those required by law. To the extent permitted by law, the developer is not liable for losses caused by device, connection or third-party service failures.</p><h2>9. Privacy</h2><p>See the Privacy Policy in Settings.</p><h2>10. Contact</h2><p><a href="mailto:contato.rabbit1298@gmail.com">contato.rabbit1298@gmail.com</a></p></article>
+<article class="doc" data-l="es"><h1>Términos de Uso — Torre Rúnica</h1><p class="date">Última actualización: 15 de diciembre de 2026</p><p>Al jugar Torre Rúnica, aceptas estos términos.</p><h2>1. El juego</h2><p>Torre Rúnica es un juego gratuito de Rabbit Desenvolvedor. Puedes instalarlo y jugarlo para uso personal, sin fines comerciales.</p><h2>2. Objetos del juego</h2><p>Almas, runas, llaves, oro, cartas y apariencias son objetos virtuales. No tienen valor en dinero, no se pueden cambiar por dinero y solo existen dentro del juego.</p><h2>3. Progreso</h2><p>El progreso se guarda en tu dispositivo. Para no perderlo al cambiar de celular o reinstalar el juego, usa la Copia de seguridad en Ajustes. El desarrollador no puede recuperar progreso perdido.</p><h2>4. Compras</h2><p>La compra &quot;Quitar anuncios&quot; la procesa Google Play y queda vinculada a tu cuenta de Google. Los reembolsos siguen las reglas de Google Play. Usa &quot;Restaurar compra&quot; si cambias de dispositivo.</p><h2>5. Anuncios</h2><p>El juego muestra anuncios de Google AdMob. Los anuncios con recompensa son siempre opcionales.</p><h2>6. Uso correcto</h2><p>No modifiques el juego, no lo copies para revenderlo ni intentes hacer trampa en el juego, las compras o los anuncios.</p><h2>7. Cambios</h2><p>El juego puede recibir actualizaciones que cambien el contenido y el equilibrio, y estos términos pueden actualizarse. La fecha de arriba indica la versión actual.</p><h2>8. Garantía</h2><p>El juego se ofrece tal como está, sin garantías más allá de las que exige la ley. En la medida en que la ley lo permita, el desarrollador no responde por pérdidas causadas por fallas del dispositivo, de la conexión o de servicios de terceros.</p><h2>9. Privacidad</h2><p>Consulta la Política de Privacidad en Ajustes.</p><h2>10. Contacto</h2><p><a href="mailto:contato.rabbit1298@gmail.com">contato.rabbit1298@gmail.com</a></p></article>
+</main>
+<footer data-l="pt"><a data-keep="./" href="./">Início</a><a data-keep="privacidade.html" href="privacidade.html">Política de privacidade</a><a data-keep="termos.html" href="termos.html">Termos de uso</a><a href="mailto:contato.rabbit1298@gmail.com">Contato: contato.rabbit1298@gmail.com</a><span>© 2026 Rabbit Desenvolvedor</span></footer><footer data-l="en"><a data-keep="./" href="./">Home</a><a data-keep="privacidade.html" href="privacidade.html">Privacy policy</a><a data-keep="termos.html" href="termos.html">Terms of use</a><a href="mailto:contato.rabbit1298@gmail.com">Contact: contato.rabbit1298@gmail.com</a><span>© 2026 Rabbit Desenvolvedor</span></footer><footer data-l="es"><a data-keep="./" href="./">Inicio</a><a data-keep="privacidade.html" href="privacidade.html">Política de privacidad</a><a data-keep="termos.html" href="termos.html">Términos de uso</a><a href="mailto:contato.rabbit1298@gmail.com">Contacto: contato.rabbit1298@gmail.com</a><span>© 2026 Rabbit Desenvolvedor</span></footer>
+<script>
+(function(){var M={pt:'pt-BR',en:'en',es:'es'};
+function pick(){var q=(location.search.match(/[?&]lang=(pt|en|es)/)||[])[1];if(q)return q;
+try{var s=localStorage.getItem('tr-lang');if(M[s])return s}catch(e){}
+var n=(navigator.language||'pt').toLowerCase();return n.indexOf('pt')===0?'pt':n.indexOf('es')===0?'es':'en'}
+function set(l){document.documentElement.lang=M[l];document.querySelectorAll('.langs button').forEach(function(b){b.classList.toggle('on',b.dataset.set===l)});
+var t=document.querySelector('meta[name=t-'+l+']');if(t)document.title=t.content;
+document.querySelectorAll('a[data-keep]').forEach(function(a){a.href=a.getAttribute('data-keep')+'?lang='+l})}
+set(pick());document.querySelectorAll('.langs button').forEach(function(b){b.onclick=function(){set(b.dataset.set);try{localStorage.setItem('tr-lang',b.dataset.set)}catch(e){}}})})();
+</script>
+</body>
+</html>
